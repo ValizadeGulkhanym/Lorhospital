@@ -1,0 +1,50 @@
+[
+{
+"id": 1,
+"titleTop": "TİMPANOMETRİYA",
+"date": "2025-03-28",
+"category": "Qulaq xəstəlikləri",
+"image": "/images/im1.svg",
+"link": "/melumatlar/timpanometriya"
+},
+{
+"id": 2,
+"titleTop": "Skrining Bera",
+"date": "2025-06-24",
+"category": "Burun xəstəlikləri",
+"image": "/images/im2.svg",
+"link": "/melumatlar/skrining-bera"
+},
+{
+"id": 3,
+"titleTop": "Tez-tez boğaz ağrısı yaşayırsınız?",
+"date": "2025-08-01",
+"category": "Baş-Boyun cərrahiyyəsi",
+"image": "/images/im3.svg",
+"link": "/melumatlar/bogaz-agrisi"
+},
+{
+"id": 4,
+"titleTop": "Lor əməliyyatı zamanı anesteziya",
+"date": "2025-03-28",
+"category": "Anesteziya",
+"image": "/images/im4.svg",
+"link": "/melumatlar/anesteziya"
+},
+{
+"id": 3,
+"titleTop": "Tez-tez boğaz ağrısı yaşayırsınız?",
+"date": "2025-08-01",
+"category": "Baş-Boyun cərrahiyyəsi",
+"image": "/images/im3.svg",
+"link": "/melumatlar/bogaz-agrisi"
+},
+{
+"id": 4,
+"titleTop": "Lor əməliyyatı zamanı anesteziya",
+"date": "2025-03-28",
+"category": "Anesteziya",
+"image": "/images/im4.svg",
+"link": "/melumatlar/anesteziya"
+}
+]

@@ -1,0 +1,156 @@
+.header {
+width: 100%;
+background: #fff;
+border: none;
+position: sticky;
+top: 0;
+z-index: 100;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.container {
+max-width: 90%;
+margin: 0 auto;
+padding: 16px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.logo img {
+width: 88px;
+height: 33px;
+}
+
+.nav {
+display: flex;
+gap: 24px;
+}
+
+.navLink {
+font-weight: 600;
+font-size: 16px;
+line-height: 1;
+letter-spacing: -0.05em;
+color: #8a8a8a;
+text-decoration: none;
+}
+
+.navLink:hover {
+color: #0095da;
+}
+
+.active {
+color: #0095da;
+}
+
+.actions {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.search {
+padding: 6px 10px;
+border-radius: 20px;
+border: 1px solid #ddd;
+outline: none;
+width: 60px;
+}
+.phone {
+border: none;
+background: transparent;
+cursor: pointer;
+}
+.phone img {
+width: 85.6px;
+}
+.burger {
+display: none;
+border: none;
+background: transparent;
+cursor: pointer;
+width: 40px;
+height: 40px;
+padding: 8px;
+flex-direction: column;
+justify-content: center;
+gap: 6px;
+}
+
+.burgerLine {
+width: 100%;
+height: 2px;
+background: #0095da;
+border-radius: 2px;
+margin: 0;
+}
+
+@media (min-width: 1200px) {
+.nav a {
+font-weight: 700;
+font-size: 20px;
+}
+.search {
+padding: 8px 12px;
+width: 139px;
+height: 26px;
+}
+.phone img {
+width: 139px;
+height: 45px;
+}
+.logo img {
+width: 136px;
+height: 55px;
+}
+}
+
+.mobileMenu {
+display: none;
+background: #fff;
+border-top: 1px solid #eee;
+padding: 12px 16px;
+position: fixed;
+top: 10.2%;
+right: 0;
+left: 0;
+z-index: 9999;
+}
+
+.mobileMenu a {
+display: block;
+padding: 12px 4px;
+text-decoration: none;
+color: #8a8a8a;
+font-weight: 600;
+}
+
+.mobileMenu a:hover {
+color: #0095da;
+}
+
+/* ✅ MOBILE BREAKPOINT */
+@media (max-width: 768px) {
+.nav {
+display: none;
+}
+
+.phone img {
+display: none;
+}
+
+.burger {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+}
+
+.mobileMenu {
+display: none;
+}
+
+.mobileMenuOpen {
+display: block;
+}
+}

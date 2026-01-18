@@ -1,0 +1,167 @@
+.footer {
+background: #0095da;
+color: #fff;
+pading-bottom: 30px;
+}
+
+.container {
+width: min(1200px, 92%);
+margin: 0 auto;
+position: relative;
+padding: clamp(26px, 4vw, 46px) 0 clamp(22px, 3vw, 34px);
+}
+
+.top {
+display: grid;
+grid-template-columns: 1.2fr 1fr 1fr;
+gap: clamp(20px, 4vw, 60px);
+align-items: start;
+}
+
+.brandText {
+margin: 14px 0 22px;
+line-height: 1.35;
+font-size: clamp(14px, 1.2vw, 16px);
+}
+
+.logo {
+width: 160px;
+max-width: 100%;
+display: block;
+}
+
+.social {
+display: flex;
+gap: 14px;
+margin-top: 8px;
+}
+
+.socBtn {
+width: 44px;
+height: 44px;
+border-radius: 999px;
+background: #ffffff;
+display: grid;
+place-items: center;
+text-decoration: none;
+}
+.socBtn img {
+width: 18px;
+height: 18px;
+}
+
+.title {
+font-family: "Montserrat", sans-serif;
+margin: 0 0 14px;
+font-weight: 700;
+font-size: 18px;
+line-height: 34.13px;
+letter-spacing: 0%;
+color: #fff;
+}
+
+.list {
+list-style: none;
+padding: 0;
+margin: 0;
+display: grid;
+gap: 10px;
+}
+
+.item {
+display: flex;
+gap: 10px;
+align-items: flex-start;
+font-size: 14px;
+line-height: 1.35;
+opacity: 0.95;
+}
+
+.icon {
+width: 16px;
+height: 16px;
+margin-top: 2px;
+}
+
+.bullet {
+width: 18px;
+height: 18px;
+border-radius: 4px;
+background: rgba(255, 255, 255, 0.25);
+display: grid;
+place-items: center;
+font-weight: 700;
+}
+
+.askWrap {
+margin-top: 18px;
+display: flex;
+align-items: center;
+border: 1.5px solid rgba(255, 255, 255, 0.75);
+border-radius: 999px;
+height: 44px;
+overflow: hidden;
+max-width: 360px;
+}
+
+.askInput {
+flex: 1;
+height: 100%;
+border: 0;
+outline: 0;
+background: transparent;
+color: #fff;
+padding: 0 16px;
+font-size: 14px;
+}
+.askInput::placeholder {
+color: rgba(255, 255, 255, 0.85);
+}
+
+.askBtn {
+width: 60px;
+height: 60px;
+border: 0;
+background: rgba(255, 255, 255, 0.18);
+display: grid;
+place-items: center;
+cursor: pointer;
+}
+.askBtn img {
+width: 40px;
+height: 40px;
+}
+
+.divider {
+margin-block: clamp(22px, 3vw, 50px);
+height: 1px;
+background: rgba(255, 255, 255, 0.35);
+}
+
+.toTop {
+position: absolute;
+right: 0;
+bottom: 10px;
+width: 52px;
+height: 52px;
+border-radius: 999px;
+border: 1.5px solid rgba(255, 255, 255, 0.75);
+background: transparent;
+display: grid;
+place-items: center;
+cursor: pointer;
+}
+.toTop img {
+width: 16px;
+height: 16px;
+}
+
+@media (max-width: 900px) {
+.top {
+grid-template-columns: 1fr;
+}
+.toTop {
+right: 0;
+bottom: -10px;
+}
+}

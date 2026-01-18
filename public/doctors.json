@@ -1,0 +1,458 @@
+[
+{
+"id": 1,
+"name": "Dr. Aqil Ağayev",
+"specialty": "Qulaq, Burun, Boğaz cərrahı",
+"role": "Otorinoloq",
+"image": "images/aqil.svg",
+"experienceYears": 5,
+"patientCount": 0,
+"reviewsCount": 0,
+
+"position": "Qulaq Burun Boğaz cərrahı, Otorinoloq",
+"center": "Baş ixtisaslaşma mərkəzi",
+
+"education": [
+"2010-cu ildə Azərbaycan Tibb Universiteti fərqlənmə diplomu ilə bitirmişdir.",
+"2010–2011-ci illərdə Qulaq Burun Boğaz ixtisası üzrə internatura keçmişdir.",
+"2015-ci ildə Türkiyə, İzmir Ege Universiteti Qulaq Burun Boğaz anabilim dalında ixtisaslaşmışdır.",
+"2018–2019-cu illərdə Türkiyə Ankara, Başkent Universiteti Otorinologiya ixtisasında təkmilləşmə keçmişdir."
+],
+
+"directions": [
+"Pediatrik əməliyyatlar",
+"Tonzillektomiya, Adenoidektomiya, Qulaq pərdəsinə tüp taxılması",
+"Septoplastika (burun çəpərinin düzəldilməsi)",
+"Burun balıqqulaqlarının radiotezliklə müalicəsi (konxalar)",
+"Burun əməliyyatları (açıq və qapalı rinoplastika)",
+"Polipofomiya, FESS (funksional endoskopik sinus cərrahiyyəsi)",
+"Rinoplastika",
+"Qulaq seyvanının plastikası",
+"Timpanoplastika",
+"Miringoplastika",
+"Mastoidotomiya",
+"Stapedektomiya",
+"Qulaq törəmələri",
+"Xoanal atreziya"
+],
+
+"articles": [
+{
+"id": 1,
+"title": "Uşaqlarda badamcıq əməliyyatları nə vaxt edilməlidir?",
+"date": "2023"
+},
+{
+"id": 2,
+"title": "Sinusit xəstəliyinin müasir müalicə üsulları",
+"date": "2024"
+}
+],
+
+"reviews": [
+{
+"id": 1,
+"name": "Aysel Q.",
+"text": "Çox diqqətli və peşəkar həkimdir. Müalicədən razı qaldım.",
+"stars": 5
+},
+{
+"id": 2,
+"name": "Rauf M.",
+"text": "Əməliyyat çox uğurlu keçdi, təşəkkür edirəm.",
+"stars": 5
+}
+]
+},
+{
+"id": 2,
+"name": "Dr. Nigar Muradova",
+"specialty": "Qulaq Burun Boğaz cərrahı",
+"role": "Otorinoloq",
+"image": "images/nigar.svg",
+
+"experienceYears": 5,
+"patientCount": 0,
+"reviewsCount": 0,
+
+"position": "Qulaq Burun Boğaz cərrahı, Otorinoloq",
+"center": "Baş ixtisaslaşma mərkəzi",
+
+"education": [
+"2010-cu ildə Azərbaycan Tibb Universiteti fərqlənmə diplomu ilə bitirmişdir.",
+"2010–2011-ci illərdə Qulaq Burun Boğaz ixtisası üzrə internatura keçmişdir.",
+"2015-ci ildə Türkiyə, İzmir Ege Universiteti Qulaq Burun Boğaz anabilim dalında ixtisaslaşmışdır.",
+"2018–2019-cu illərdə Türkiyə Ankara, Başkent Universiteti Otorinologiya ixtisasında təkmilləşmə keçmişdir."
+],
+
+"directions": [
+"Pediatrik əməliyyatlar",
+"Tonzillektomiya, Adenoidektomiya, Qulaq pərdəsinə tüp taxılması",
+"Septoplastika (burun çəpərinin düzəldilməsi)",
+"Burun balıqqulaqlarının radiotezliklə müalicəsi (konxalar)",
+"Burun əməliyyatları (açıq və qapalı rinoplastika)",
+"Polipofomiya, FESS (funksional endoskopik sinus cərrahiyyəsi)",
+"Rinoplastika",
+"Qulaq seyvanının plastikası",
+"Timpanoplastika",
+"Miringoplastika",
+"Mastoidotomiya",
+"Stapedektomiya",
+"Qulaq törəmələri",
+"Xoanal atreziya"
+],
+
+"articles": [
+{
+"id": 1,
+"title": "Uşaqlarda badamcıq əməliyyatları nə vaxt edilməlidir?",
+"date": "2023"
+},
+{
+"id": 2,
+"title": "Sinusit xəstəliyinin müasir müalicə üsulları",
+"date": "2024"
+}
+],
+
+"reviews": [
+{
+"id": 1,
+"name": "Aysel Q.",
+"text": "Çox diqqətli və peşəkar həkimdir. Müalicədən razı qaldım.",
+"stars": 5
+},
+{
+"id": 2,
+"name": "Rauf M.",
+"text": "Əməliyyat çox uğurlu keçdi, təşəkkür edirəm.",
+"stars": 5
+}
+]
+},
+{
+"id": 3,
+"name": "Dr. Nigar Muradova",
+"specialty": "Qulaq, Burun, Boğaz cərrahı",
+"role": "Otorinoloq",
+"image": "images/nigar.svg",
+"experienceYears": 5,
+"patientCount": 0,
+"reviewsCount": 0,
+
+"position": "Qulaq Burun Boğaz cərrahı, Otorinoloq",
+"center": "Baş ixtisaslaşma mərkəzi",
+
+"education": [
+"2010-cu ildə Azərbaycan Tibb Universiteti fərqlənmə diplomu ilə bitirmişdir.",
+"2010–2011-ci illərdə Qulaq Burun Boğaz ixtisası üzrə internatura keçmişdir.",
+"2015-ci ildə Türkiyə, İzmir Ege Universiteti Qulaq Burun Boğaz anabilim dalında ixtisaslaşmışdır.",
+"2018–2019-cu illərdə Türkiyə Ankara, Başkent Universiteti Otorinologiya ixtisasında təkmilləşmə keçmişdir."
+],
+
+"directions": [
+"Pediatrik əməliyyatlar",
+"Tonzillektomiya, Adenoidektomiya, Qulaq pərdəsinə tüp taxılması",
+"Septoplastika (burun çəpərinin düzəldilməsi)",
+"Burun balıqqulaqlarının radiotezliklə müalicəsi (konxalar)",
+"Burun əməliyyatları (açıq və qapalı rinoplastika)",
+"Polipofomiya, FESS (funksional endoskopik sinus cərrahiyyəsi)",
+"Rinoplastika",
+"Qulaq seyvanının plastikası",
+"Timpanoplastika",
+"Miringoplastika",
+"Mastoidotomiya",
+"Stapedektomiya",
+"Qulaq törəmələri",
+"Xoanal atreziya"
+],
+
+"articles": [
+{
+"id": 1,
+"title": "Uşaqlarda badamcıq əməliyyatları nə vaxt edilməlidir?",
+"date": "2023"
+},
+{
+"id": 2,
+"title": "Sinusit xəstəliyinin müasir müalicə üsulları",
+"date": "2024"
+}
+],
+
+"reviews": [
+{
+"id": 1,
+"name": "Aysel Q.",
+"text": "Çox diqqətli və peşəkar həkimdir. Müalicədən razı qaldım.",
+"stars": 5
+},
+{
+"id": 2,
+"name": "Rauf M.",
+"text": "Əməliyyat çox uğurlu keçdi, təşəkkür edirəm.",
+"stars": 5
+}
+]
+},
+{
+"id": 4,
+"name": "Dr. Xəyyam Musayev",
+"specialty": "Qulaq, Burun, Boğaz və Baş-Boyun",
+"role": "Cərrahiyyə üzrə uzman",
+"image": "images/xeyyam.svg",
+"experienceYears": 5,
+"patientCount": 0,
+"reviewsCount": 0,
+
+"position": "Qulaq Burun Boğaz cərrahı, Otorinoloq",
+"center": "Baş ixtisaslaşma mərkəzi",
+
+"education": [
+"2010-cu ildə Azərbaycan Tibb Universiteti fərqlənmə diplomu ilə bitirmişdir.",
+"2010–2011-ci illərdə Qulaq Burun Boğaz ixtisası üzrə internatura keçmişdir.",
+"2015-ci ildə Türkiyə, İzmir Ege Universiteti Qulaq Burun Boğaz anabilim dalında ixtisaslaşmışdır.",
+"2018–2019-cu illərdə Türkiyə Ankara, Başkent Universiteti Otorinologiya ixtisasında təkmilləşmə keçmişdir."
+],
+
+"directions": [
+"Pediatrik əməliyyatlar",
+"Tonzillektomiya, Adenoidektomiya, Qulaq pərdəsinə tüp taxılması",
+"Septoplastika (burun çəpərinin düzəldilməsi)",
+"Burun balıqqulaqlarının radiotezliklə müalicəsi (konxalar)",
+"Burun əməliyyatları (açıq və qapalı rinoplastika)",
+"Polipofomiya, FESS (funksional endoskopik sinus cərrahiyyəsi)",
+"Rinoplastika",
+"Qulaq seyvanının plastikası",
+"Timpanoplastika",
+"Miringoplastika",
+"Mastoidotomiya",
+"Stapedektomiya",
+"Qulaq törəmələri",
+"Xoanal atreziya"
+],
+
+"articles": [
+{
+"id": 1,
+"title": "Uşaqlarda badamcıq əməliyyatları nə vaxt edilməlidir?",
+"date": "2023"
+},
+{
+"id": 2,
+"title": "Sinusit xəstəliyinin müasir müalicə üsulları",
+"date": "2024"
+}
+],
+
+"reviews": [
+{
+"id": 1,
+"name": "Aysel Q.",
+"text": "Çox diqqətli və peşəkar həkimdir. Müalicədən razı qaldım.",
+"stars": 5
+},
+{
+"id": 2,
+"name": "Rauf M.",
+"text": "Əməliyyat çox uğurlu keçdi, təşəkkür edirəm.",
+"stars": 5
+}
+]
+},
+{
+"id": 5,
+"name": "Dr. Aqil Ağayev",
+"specialty": "Qulaq, Burun, Boğaz cərrahı",
+"role": "Otorinoloq",
+"image": "images/aqil.svg",
+"experienceYears": 5,
+"patientCount": 0,
+"reviewsCount": 0,
+
+"position": "Qulaq Burun Boğaz cərrahı, Otorinoloq",
+"center": "Baş ixtisaslaşma mərkəzi",
+
+"education": [
+"2010-cu ildə Azərbaycan Tibb Universiteti fərqlənmə diplomu ilə bitirmişdir.",
+"2010–2011-ci illərdə Qulaq Burun Boğaz ixtisası üzrə internatura keçmişdir.",
+"2015-ci ildə Türkiyə, İzmir Ege Universiteti Qulaq Burun Boğaz anabilim dalında ixtisaslaşmışdır.",
+"2018–2019-cu illərdə Türkiyə Ankara, Başkent Universiteti Otorinologiya ixtisasında təkmilləşmə keçmişdir."
+],
+
+"directions": [
+"Pediatrik əməliyyatlar",
+"Tonzillektomiya, Adenoidektomiya, Qulaq pərdəsinə tüp taxılması",
+"Septoplastika (burun çəpərinin düzəldilməsi)",
+"Burun balıqqulaqlarının radiotezliklə müalicəsi (konxalar)",
+"Burun əməliyyatları (açıq və qapalı rinoplastika)",
+"Polipofomiya, FESS (funksional endoskopik sinus cərrahiyyəsi)",
+"Rinoplastika",
+"Qulaq seyvanının plastikası",
+"Timpanoplastika",
+"Miringoplastika",
+"Mastoidotomiya",
+"Stapedektomiya",
+"Qulaq törəmələri",
+"Xoanal atreziya"
+],
+
+"articles": [
+{
+"id": 1,
+"title": "Uşaqlarda badamcıq əməliyyatları nə vaxt edilməlidir?",
+"date": "2023"
+},
+{
+"id": 2,
+"title": "Sinusit xəstəliyinin müasir müalicə üsulları",
+"date": "2024"
+}
+],
+
+"reviews": [
+{
+"id": 1,
+"name": "Aysel Q.",
+"text": "Çox diqqətli və peşəkar həkimdir. Müalicədən razı qaldım.",
+"stars": 5
+},
+{
+"id": 2,
+"name": "Rauf M.",
+"text": "Əməliyyat çox uğurlu keçdi, təşəkkür edirəm.",
+"stars": 5
+}
+]
+},
+{
+"id": 6,
+"name": "Dr. Nigar Muradova",
+"specialty": "Qulaq, Burun, Boğaz cərrahı",
+"role": "Otorinoloq",
+"image": "images/nigar.svg",
+"experienceYears": 5,
+"patientCount": 0,
+"reviewsCount": 0,
+
+"position": "Qulaq Burun Boğaz cərrahı, Otorinoloq",
+"center": "Baş ixtisaslaşma mərkəzi",
+
+"education": [
+"2010-cu ildə Azərbaycan Tibb Universiteti fərqlənmə diplomu ilə bitirmişdir.",
+"2010–2011-ci illərdə Qulaq Burun Boğaz ixtisası üzrə internatura keçmişdir.",
+"2015-ci ildə Türkiyə, İzmir Ege Universiteti Qulaq Burun Boğaz anabilim dalında ixtisaslaşmışdır.",
+"2018–2019-cu illərdə Türkiyə Ankara, Başkent Universiteti Otorinologiya ixtisasında təkmilləşmə keçmişdir."
+],
+
+"directions": [
+"Pediatrik əməliyyatlar",
+"Tonzillektomiya, Adenoidektomiya, Qulaq pərdəsinə tüp taxılması",
+"Septoplastika (burun çəpərinin düzəldilməsi)",
+"Burun balıqqulaqlarının radiotezliklə müalicəsi (konxalar)",
+"Burun əməliyyatları (açıq və qapalı rinoplastika)",
+"Polipofomiya, FESS (funksional endoskopik sinus cərrahiyyəsi)",
+"Rinoplastika",
+"Qulaq seyvanının plastikası",
+"Timpanoplastika",
+"Miringoplastika",
+"Mastoidotomiya",
+"Stapedektomiya",
+"Qulaq törəmələri",
+"Xoanal atreziya"
+],
+
+"articles": [
+{
+"id": 221,
+"title": "Uşaqlarda badamcıq əməliyyatları nə vaxt edilməlidir?",
+"date": "2023"
+},
+{
+"id": 332,
+"title": "Sinusit xəstəliyinin müasir müalicə üsulları",
+"date": "2024"
+}
+],
+
+"reviews": [
+{
+"id": 147,
+"name": "Aysel Q.",
+"text": "Çox diqqətli və peşəkar həkimdir. Müalicədən razı qaldım.",
+"stars": 5
+},
+{
+"id": 452,
+"name": "Rauf M.",
+"text": "Əməliyyat çox uğurlu keçdi, təşəkkür edirəm.",
+"stars": 5
+}
+]
+},
+{
+"id": 7,
+"name": "Dr. Xəyyam Musayev",
+"specialty": "Qulaq, Burun, Boğaz və Baş-Boyun",
+"role": "Cərrahiyyə üzrə uzman",
+"image": "images/xeyyam.svg",
+"experienceYears": 8,
+"patientCount": 0,
+"reviewsCount": 0,
+
+"position": "Qulaq Burun Boğaz cərrahı, Otorinoloq",
+"center": "Baş ixtisaslaşma mərkəzi",
+
+"education": [
+"2010-cu ildə Azərbaycan Tibb Universiteti fərqlənmə diplomu ilə bitirmişdir.",
+"2010–2011-ci illərdə Qulaq Burun Boğaz ixtisası üzrə internatura keçmişdir.",
+"2015-ci ildə Türkiyə, İzmir Ege Universiteti Qulaq Burun Boğaz anabilim dalında ixtisaslaşmışdır.",
+"2018–2019-cu illərdə Türkiyə Ankara, Başkent Universiteti Otorinologiya ixtisasında təkmilləşmə keçmişdir."
+],
+
+"directions": [
+"Pediatrik əməliyyatlar",
+"Tonzillektomiya, Adenoidektomiya, Qulaq pərdəsinə tüp taxılması",
+"Septoplastika (burun çəpərinin düzəldilməsi)",
+"Burun balıqqulaqlarının radiotezliklə müalicəsi (konxalar)",
+"Burun əməliyyatları (açıq və qapalı rinoplastika)",
+"Polipofomiya, FESS (funksional endoskopik sinus cərrahiyyəsi)",
+"Rinoplastika",
+"Qulaq seyvanının plastikası",
+"Timpanoplastika",
+"Miringoplastika",
+"Mastoidotomiya",
+"Stapedektomiya",
+"Qulaq törəmələri",
+"Xoanal atreziya"
+],
+
+"articles": [
+{
+"id": 1122,
+"title": "Uşaqlarda badamcıq əməliyyatları nə vaxt edilməlidir?",
+"date": "2023"
+},
+{
+"id": 255,
+"title": "Sinusit xəstəliyinin müasir müalicə üsulları",
+"date": "2024"
+}
+],
+
+"reviews": [
+{
+"id": 111111,
+"name": "Aysel Q.",
+"text": "Çox diqqətli və peşəkar həkimdir. Müalicədən razı qaldım.",
+"stars": 5
+},
+{
+"id": 24455,
+"name": "Rauf M.",
+"text": "Əməliyyat çox uğurlu keçdi, təşəkkür edirəm.",
+"stars": 5
+}
+]
+}
+]

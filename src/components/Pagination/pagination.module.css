@@ -1,0 +1,63 @@
+.pagination {
+display: flex;
+align-items: center;
+gap: 10px;
+justify-content: center;
+margin-top: 18px;
+}
+
+/* ikon düymələri: ‹ › »» */
+.iconBtn {
+width: 42px;
+height: 42px;
+border: 1px solid #e5e7eb;
+background: #fff;
+border-radius: 8px;
+cursor: pointer;
+font-size: 20px;
+line-height: 1;
+display: grid;
+place-items: center;
+}
+
+.iconBtn:disabled {
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+.pageBtn {
+width: 42px;
+height: 42px;
+border: 1px solid #e5e7eb;
+background: #fff;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+display: grid;
+place-items: center;
+}
+
+.pageBtn:hover,
+.iconBtn:hover {
+background: #f3f4f6;
+}
+
+.active {
+background: #0095da;
+border-color: #0095da;
+color: #fff;
+font-weight: 600;
+}
+
+.active:hover {
+background: #0095da;
+}
+
+.dots {
+width: 42px;
+height: 42px;
+display: grid;
+place-items: center;
+color: #9ca3af;
+font-size: 18px;
+}
